@@ -1,0 +1,25 @@
+@media (min-width: 768px) {
+    .barra {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .portada {
+        padding: 90px 0;
+    }
+
+    h1 {
+        font-size: 4.5rem;
+    }
+
+    .proyectos {
+        grid-template-columns: 1fr;
+    }
+
+    .proyecto {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+    }
+}
